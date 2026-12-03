@@ -31,8 +31,9 @@ Extrude all the 4 square to 30mm and complete the entire 3-D Table with four Leg
 1. Select the base view and position the model to project from base view 
 2. Select the projected view to generate orthographic projections.
 
-<img width="668" height="552" alt="Screenshot 2026-12-03 234343" src="https://github.com/user-attachments/assets/1b90d968-47d5-4586-8f5a-2cbe6558720e" />
+
 <img width="586" height="561" alt="Screenshot 2026-12-03 234333" src="https://github.com/user-attachments/assets/07ba87ca-736a-432a-ba3e-df9c8e9e4938" />
+
 <img width="1056" height="712" alt="Screenshot 2026-12-03 234315" src="https://github.com/user-attachments/assets/75884c0b-eb32-459f-9da8-f4201ef4f029" />
 
 
@@ -40,8 +41,11 @@ Extrude all the 4 square to 30mm and complete the entire 3-D Table with four Leg
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
-<img width="1000" height="710" alt="Screenshot 2026-12-03 234610" src="https://github.com/user-attachments/assets/06043b2b-b64e-45b8-ae56-dd3963ad5d4d" />
+
 <img width="1056" height="712" alt="Screenshot 2026-12-03 234315" src="https://github.com/user-attachments/assets/48ebf3ea-b4fe-4eb1-b065-3d367e712a62" />
+
+<img width="1000" height="710" alt="Screenshot 2026-12-03 234610" src="https://github.com/user-attachments/assets/06043b2b-b64e-45b8-ae56-dd3963ad5d4d" />
+
 
 
 ## RESULT:
